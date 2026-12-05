@@ -60,7 +60,9 @@ build date exactly as shown in Settings):
 
 **Release checklist (per update):**
 
-1. Build the new state pack(s) and upload `state_N.zb` to a release.
+1. Build the new state pack(s) and upload `state_N.zb` to a release. Overwrite
+   the same-named asset in the **same existing release tag** — do not create a
+   new tag; the app has these URLs hard-coded.
 2. Regenerate `catalog.json` listing **all** current packs (not just the new one).
 3. Upload `catalog.json` to the release that is the **latest** release
    (re-publishing updates the `/releases/latest/download/` URL automatically).
